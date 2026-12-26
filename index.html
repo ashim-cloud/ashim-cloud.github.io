@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ASHIM. — CLOUD & DevOps ENGINEER</title>
+  <meta name="description" content="Portfolio of a Cloud & DevOps Engineer." />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600;700;800&family=Inter:wght@700;800;900&family=Space+Mono:wght@400;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-W4RXK7DX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+  </script>
+</head>
+
+<body class="is-loading">
+
+  <!-- Shared SVG: placeholder avatar (replace with <img src="you.jpg"> if you like) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="avatar" viewBox="0 0 200 240" preserveAspectRatio="xMidYMid meet">
+        <path d="M20 240c4-52 36-70 80-70s76 18 80 70z" fill="#1b1b1f" />
+        <path d="M80 160l20 26 20-26" fill="#e9c9b0" />
+        <rect x="86" y="132" width="28" height="34" rx="10" fill="#efd2bb" />
+        <ellipse cx="100" cy="100" rx="40" ry="46" fill="#f3d9c4" />
+        <path d="M58 92c-4-40 20-60 46-58 30 2 44 24 38 58-8-16-20-24-34-24-22 0-36 10-50 24z" fill="#16161a" />
+        <path d="M60 80l-8 20 12-8zM140 80l8 20-12-8z" fill="#16161a" />
+        <g fill="none" stroke="#16161a" stroke-width="3">
+          <circle cx="82" cy="104" r="12" />
+          <circle cx="118" cy="104" r="12" />
+          <path d="M94 104h12" />
+        </g>
+        <circle cx="82" cy="104" r="3.5" fill="#2a2a33" />
+        <circle cx="118" cy="104" r="3.5" fill="#2a2a33" />
+        <path d="M92 128q8 4 16 0" stroke="#b9876c" stroke-width="2.2" fill="none" stroke-linecap="round" />
+      </symbol>
+    </defs>
+  </svg>
+
+  <!-- ============ LOADER ============ -->
+  <div id="loader">
+    <div class="loader-grid"></div>
+    <span class="side-text left">Creative / Digital</span>
+    <span class="side-text right">Design / Build</span>
+    <div class="loader-center">
+      <div class="welcome"><i></i><span>Welcome</span><i></i></div>
+      <div class="im">I'm</div>
+      <h1 class="loader-name"><span data-full-name>ASHIM</span><b class="dot"></b></h1>
+      <div class="loader-line"></div>
+      <div class="loader-role"><b></b><span>CLOUD & DevOps ENGINEER</span><b></b></div>
+    </div>
+    <div class="enter">
+      <button id="enterBtn" class="enter-btn" aria-label="Click to go to the next page"><svg viewBox="0 0 24 24">
+          <path d="M12 4v16M6 14l6 6 6-6" />
+        </svg></button>
+      <span>Click to next page</span>
+    </div>
+  </div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#home" class="logo"><span data-brand-name>ASHIM</span><b>.</b></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" class="active">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Work</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="burger" id="burger" aria-label="Menu"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home">
+      <div class="hero-text">
+        <h2 class="hero-title">
+          <span class="line" data-reveal-line>Hi, I'm <span data-brand-name>ASHIM</span>,</span>
+          <span class="line"><span id="typed"></span><span class="caret"></span></span>
+        </h2>
+        <p class="hero-sub" data-reveal>I build considered digital experiences with a clean, modern point of view.</p>
+        <div class="hero-cta" data-reveal>
+          <div class="socials" data-reveal>
+            <a href="#" class="soc" data-link="linkedin" aria-label="LinkedIn"><span class="logo-ico"
+                style="--b:#0A66C2"><svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.125 2.062 2.062 0 0 1 0 4.125zm1.782 13.019H3.555V9h3.564v11.452z" />
+                </svg></span>LinkedIn</a>
+            <a href="#" class="soc" data-link="github" aria-label="GitHub"><span class="logo-ico"
+                style="--b:#181717"><svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" />
+                </svg></span>GitHub</a>
+            <button type="button" class="btn btn-ghost" id="resumeBtn"><svg viewBox="0 0 24 24">
+                <path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8zM14 3v5h5M9 14h6M9 17h4" />
+              </svg>View Resume</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual" data-reveal-right>
+        <div class="monitor" id="monitor">
+          <div class="monitor-bar"><span><i class="led amber"></i>ASHIM</span><span>ON<i class="led amber"></i></span>
+          </div>
+          <div class="screen" id="avatarScreen">
+            <img class="tech-network-image head-fallback" src="assets/images/logo.png" alt="My technology network"
+              draggable="false">
+            <canvas class="tech-network-image head-canvas" id="headCanvas" width="600" height="800"
+              aria-hidden="true"></canvas>
+            <div class="glare"></div>
+          </div>
+          <div class="monitor-chin">
+            <div class="dots"></div>
+            <div class="chin-row"><u></u><i class="led amber"></i><u></u></div>
+          </div>
+          <div class="foot l"></div>
+          <div class="foot r"></div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-down" aria-label="Scroll"><svg viewBox="0 0 24 24">
+          <path d="M12 4v16M6 14l6 6 6-6" />
+        </svg></a>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="about" id="about">
+      <svg class="wave top" viewBox="0 0 1440 80" preserveAspectRatio="none">
+        <path d="M0 0h1440v30C1200 80 960 0 720 30S240 70 0 30z" fill="var(--bg)" />
+      </svg>
+      <svg class="star s1" viewBox="0 0 24 24">
+        <path d="M12 0c1 7 5 11 12 12-7 1-11 5-12 12-1-7-5-11-12-12 7-1 11-5 12-12z" />
+      </svg>
+      <svg class="star s2" viewBox="0 0 24 24">
+        <path d="M12 0c1 7 5 11 12 12-7 1-11 5-12 12-1-7-5-11-12-12 7-1 11-5 12-12z" />
+      </svg>
+      <div class="about-inner">
+        <div class="lanyard-zone" id="lanyardZone"><span class="drag-hint">Drag me · click to flip</span></div>
+        <div class="about-text">
+          <h2 class="h-big" data-reveal>Hello!</h2>
+          <p class="lead" data-reveal>Hi, I'm <strong data-brand-name>ASHIM</strong>. I'm passionate
+            about building practical technology solutions across cloud computing, artificial intelligence, and software
+            development.</p>
+
+          <p data-reveal>With a background in Master of Computer Applications (MCA), I enjoy exploring how technology
+            can solve real-world challenges. I'm particularly interested in Cloud Computing, Generative AI, and building
+            intelligent applications.</p>
+
+          <p data-reveal>As a <strong>6× AWS Certified and 2× Azure Certified professional</strong>, I specialize in
+            multi-cloud architecture and engineering across AWS and Azure, designing secure and scalable solutions
+            with Microservices, Event-Driven and Serverless architectures, DevOps automation, Cloud Migrations, and SOC
+            2
+            compliance.
+          </p>
+
+          <p data-reveal>Beyond my professional work, I enjoy experimenting with emerging technologies, building
+            personal projects, and continuously expanding my skills. I believe in hands-on learning, thoughtful
+            engineering, and creating solutions that make a meaningful impact.</p>
+        </div>
+      </div>
+      <svg class="rope" id="rope" aria-hidden="true">
+        <line id="ropeLine" x1="0" y1="0" x2="0" y2="0" />
+      </svg>
+      <div class="tag" id="tag">
+        <div class="clip"><i></i></div>
+        <div class="flipper" id="flipper">
+          <div class="badge face front">
+            <div class="badge-hole"></div>
+            <div class="badge-photo">
+              <img class="id-photo" src="assets/images/you.png" alt="Profile photo" draggable="false">
+            </div>
+          </div>
+          <div class="badge face back">
+            <div class="badge-hole"></div>
+            <div class="badge-photo">
+              <img class="id-back-photo" src="assets/images/back.png" alt="Back ID card" draggable="false" />
+            </div>
+          </div>
+        </div>
+      </div>
+      <svg class="wave bottom" viewBox="0 0 1440 80" preserveAspectRatio="none">
+        <path d="M0 80h1440V50C1200 0 960 80 720 50S240 10 0 50z" fill="var(--bg)" />
+      </svg>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section skills" id="skills">
+      <div class="head center">
+        <span class="eyebrow" data-reveal>Technical Stack</span>
+        <h2 class="h-caps" data-reveal>My Skillset</h2>
+        <p class="muted" data-reveal>A comprehensive overview of my programming languages, frameworks, and engineering
+          concepts</p>
+      </div>
+      <div class="skill-grid" id="skillGrid"></div>
+      <div class="more-skills-wrap">
+        <button type="button" class="more-skills-btn" id="moreSkillsBtn" aria-expanded="false"
+          aria-controls="moreSkillsPanel" aria-label="Show additional skills">
+          <span>More skills</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M6 9l6 6 6-6" />
+          </svg>
+        </button>
+        <div class="more-skills-panel" id="moreSkillsPanel" aria-hidden="true">
+          <div class="svc-grid" id="moreSkillsGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROCESS ============ -->
+    <section class="section process" id="process">
+      <div class="head left">
+        <span class="tag" data-reveal>My Process</span>
+        <h2 class="h-big" data-reveal>How I Build</h2>
+        <p class="muted" data-reveal>From a simple idea to a polished digital experience — I combine development,
+          design, and creative thinking at every stage.</p>
+      </div>
+      <div class="timeline" id="timeline">
+        <div class="tl-line wave-track">
+          <svg class="wave-svg" viewBox="0 0 1100 64" preserveAspectRatio="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="fiberGrad" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#b5521b" />
+                <stop offset="65%" stop-color="#e07a2f" />
+                <stop offset="100%" stop-color="#f5a623" />
+              </linearGradient>
+            </defs>
+            <path class="wave-bg"
+              d="M0,32 C92,8 183,8 275,32 C367,56 458,56 550,32 C642,8 733,8 825,32 C917,56 1008,56 1100,32" />
+            <path class="wave-dash"
+              d="M0,32 C92,8 183,8 275,32 C367,56 458,56 550,32 C642,8 733,8 825,32 C917,56 1008,56 1100,32" />
+            <path id="tlFill" class="wave-fill" pathLength="1000"
+              d="M0,32 C92,8 183,8 275,32 C367,56 458,56 550,32 C642,8 733,8 825,32 C917,56 1008,56 1100,32" />
+          </svg>
+        </div>
+        <div class="rocket data-packet" id="rocket" aria-hidden="true">
+          <span class="pkt-tail"></span>
+          <span class="pkt-core"></span>
+        </div>
+        <button class="tl-ctrl pass-btn show" id="passBtn" type="button" aria-label="Skip animation and show all steps"
+          title="Pass">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M5 5l7 7-7 7" />
+            <path d="M13 5l7 7-7 7" />
+          </svg>
+        </button>
+        <button class="tl-ctrl replay-btn" id="replayBtn" type="button" aria-label="Replay animation" title="Replay">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M3 12a9 9 0 1 0 3-6.7L3 8" />
+            <path d="M3 3v5h5" />
+          </svg>
+        </button>
+        <span class="tl-dot fiber-node" style="left:11%"></span><span class="tl-dot fiber-node"
+          style="left:37%"></span><span class="tl-dot fiber-node" style="left:63%"></span><span
+          class="tl-dot fiber-node" style="left:89%"></span>
+        <div class="steps" id="steps"></div>
+      </div>
+    </section>
+
+    <!-- ============ WORK ============ -->
+    <section class="section projects" id="projects">
+      <div class="head center">
+        <span class="eyebrow" data-reveal>Featured Work</span>
+        <h2 class="h-big" data-reveal>Work that speaks for itself</h2>
+        <p class="muted" data-reveal>Multi-client cloud infrastructure, multi-tenant platform architecture, and DevOps
+          automation delivered in production.</p>
+      </div>
+      <div class="project-grid" id="projectGrid"></div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="section experience" id="experience">
+      <div class="head center">
+        <h2 class="h-caps" data-reveal>Work Experience</h2>
+        <p class="muted" data-reveal>Hands-on experience through personal projects, freelance development, internships,
+          and continuous creative practice.</p>
+      </div>
+      <div class="exp-grid" id="expGrid"></div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="contact" id="contact">
+      <div class="contact-left">
+        <span class="eyebrow dotted" data-reveal>Let's connect</span>
+
+        <h2 class="mega" data-reveal>
+          Let's build something <span>meaningful.</span>
+        </h2>
+
+        <p class="muted" data-reveal>
+          Have an idea, a project, or just want to connect? Feel free to reach out.
+        </p>
+
+        <div class="avail" data-reveal>
+          <span class="rule"></span>
+          Available for new projects
+          <span class="rule"></span>
+        </div>
+
+        <div class="contact-icons mail-line" data-reveal>
+          <a href="mailto:ashimmunvar4@gmail.com" aria-label="Email">
+            <svg viewBox="0 0 24 24">
+              <rect x="3" y="5" width="18" height="14" rx="2" />
+              <path d="M3 7l9 6 9-6" />
+            </svg>
+          </a>
+
+          <a href="mailto:ashimmunvar4@gmail.com" data-brand-mail>
+            ashimmunvar4@gmail.com
+          </a>
+        </div>
+      </div>
+
+      <form class="contact-card" id="contactForm" data-reveal-right novalidate>
+        <span class="mini"><i class="sq"></i>Start a conversation</span>
+
+        <h3>Tell me about your idea.</h3>
+        <p class="muted small">Fill in the details below and I'll get back to you.</p>
+
+        <!-- Honeypot anti-spam field -->
+        <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"
+          style="position:absolute;left:-9999px;opacity:0;pointer-events:none" aria-hidden="true" />
+
+        <div class="row">
+          <label class="field-wrap" data-field="first">First name *<input type="text" name="first" placeholder="Ashim"
+              autocomplete="given-name" required /><span class="field-err" role="alert"></span></label>
+          <label class="field-wrap" data-field="last">Last name *<input type="text" name="last" placeholder="Munvar"
+              autocomplete="family-name" required /><span class="field-err" role="alert"></span></label>
+        </div>
+
+        <label class="field-wrap" data-field="email">Email *<input type="email" name="email"
+            placeholder="ashim@example.com" autocomplete="email" required /><span class="field-err"
+            role="alert"></span></label>
+
+        <div class="field-wrap phone-field" data-field="phone">
+          <span class="field-lbl">Contact number <small>(optional)</small></span>
+          <div class="phone-row">
+            <div class="cc-picker" id="ccPicker">
+              <button type="button" class="cc-trigger" id="ccTrigger" aria-haspopup="listbox" aria-expanded="false"
+                aria-label="Select country code">
+                <img class="cc-flag" id="ccFlag" src="https://flagcdn.com/w40/in.png" alt="India flag" width="20"
+                  height="14" />
+                <span class="cc-dial" id="ccDial">+91</span>
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M6 9l6 6 6-6" />
+                </svg>
+              </button>
+              <div class="cc-dropdown" id="ccDropdown" role="listbox" aria-label="Country codes">
+                <div class="cc-search-wrap">
+                  <input type="text" id="ccSearch" class="cc-search" placeholder="Search country or code…"
+                    autocomplete="off" />
+                </div>
+                <div class="cc-list" id="ccList"></div>
+              </div>
+            </div>
+            <input type="tel" name="phone" id="phoneInput" placeholder="98765 43210" maxlength="15" inputmode="tel"
+              autocomplete="tel-national" />
+          </div>
+          <span class="field-err" role="alert"></span>
+        </div>
+
+        <label class="field-wrap" data-field="message">Message *<textarea name="message" rows="5"
+            placeholder="Tell me more about your idea…" required></textarea><span class="field-err"
+            role="alert"></span></label>
+
+        <div class="form-foot">
+          <span class="note"><i class="led amber"></i>Usually replies within 48 hrs</span>
+
+          <button type="submit" class="btn btn-dark" id="sendBtn">
+            Send message
+            <svg viewBox="0 0 24 24">
+              <path d="M5 12h14M13 6l6 6-6 6" />
+            </svg>
+          </button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <span>© 2026 · Crafted with care</span>
+    <a href="#home" class="to-top">Back to top <i>↑</i></a>
+  </footer>
+
+  <!-- ============ RESUME POPUP ============ -->
+  <div class="modal" id="resumeModal" role="dialog" aria-modal="true" aria-labelledby="resumeTitle">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-box">
+      <div class="modal-bar">
+        <h3 id="resumeTitle">Resume</h3>
+        <div class="modal-actions">
+          <a class="btn btn-dark" id="resumeDownload" href="assets/docs/resume.pdf" download>Download <svg
+              viewBox="0 0 24 24">
+              <path d="M12 4v12M6 11l6 6 6-6M5 21h14" />
+            </svg></a>
+          <button type="button" class="modal-x" data-close aria-label="Close resume"><svg viewBox="0 0 24 24">
+              <path d="M6 6l12 12M18 6L6 18" />
+            </svg></button>
+        </div>
+      </div>
+      <div class="modal-body"><iframe id="resumeFrame" title="Resume preview"
+          src="assets/docs/resume.pdf#toolbar=0&navpanes=0&scrollbar=0"></iframe></div>
+      <div class="modal-foot">Preview not showing? <a id="resumeTab" href="assets/docs/resume.pdf" target="_blank"
+          rel="noopener">Open in a new tab</a></div>
+    </div>
+  </div>
+
+  <!-- ============ EXPERIENCE POPUP ============ -->
+  <div class="modal exp-modal" id="expModal" role="dialog" aria-modal="true" aria-labelledby="expModalTitle">
+    <div class="modal-backdrop exp-backdrop" data-exp-close></div>
+    <div class="modal-box exp-modal-box">
+      <div class="modal-bar">
+        <div>
+          <span class="exp-m-eyebrow">Precision Informatic Pvt Ltd · Oct 2025 — Present</span>
+          <h3 id="expModalTitle">Associate Cloud Engineer</h3>
+        </div>
+        <button type="button" class="modal-x" data-exp-close aria-label="Close experience details"><svg
+            viewBox="0 0 24 24">
+            <path d="M6 6l12 12M18 6L6 18" />
+          </svg></button>
+      </div>
+      <div class="exp-modal-body" id="expModalBody"></div>
+    </div>
+  </div>
+
+  <!-- ============ SKILL DETAILS POPUP ============ -->
+  <div class="modal exp-modal" id="skillModal" role="dialog" aria-modal="true" aria-labelledby="skillModalTitle">
+    <div class="modal-backdrop exp-backdrop" data-skill-close></div>
+    <div class="modal-box exp-modal-box">
+      <div class="modal-bar">
+        <div>
+          <span class="exp-m-eyebrow" id="skillModalEyebrow">Key Skill</span>
+          <h3 id="skillModalTitle">AWS</h3>
+        </div>
+        <button type="button" class="modal-x" data-skill-close aria-label="Close skill details"><svg
+            viewBox="0 0 24 24">
+            <path d="M6 6l12 12M18 6L6 18" />
+          </svg></button>
+      </div>
+      <div class="exp-modal-body" id="skillModalBody"></div>
+    </div>
+  </div>
+
+  <!-- ============ WORK DETAILS POPUP ============ -->
+  <div class="modal exp-modal" id="workModal" role="dialog" aria-modal="true" aria-labelledby="workModalTitle">
+    <div class="modal-backdrop exp-backdrop" data-work-close></div>
+    <div class="modal-box exp-modal-box">
+      <div class="modal-bar">
+        <div>
+          <span class="exp-m-eyebrow" id="workModalEyebrow">Featured Work</span>
+          <h3 id="workModalTitle">Work Details</h3>
+        </div>
+        <button type="button" class="modal-x" data-work-close aria-label="Close work details"><svg
+            viewBox="0 0 24 24">
+            <path d="M6 6l12 12M18 6L6 18" />
+          </svg></button>
+      </div>
+      <div class="exp-modal-body" id="workModalBody"></div>
+    </div>
+  </div>
+
+  <!-- ============ THEME TOAST NOTIFICATION ============ -->
+  <div class="toast-wrap" id="toastWrap" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="assets/js/script.js?v=31"></script>
+  <script src="assets/js/security.js"></script>
+</body>
+
+</html>
